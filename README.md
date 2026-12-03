@@ -132,5 +132,5 @@ write_files:
         '';
       }
 runcmd:
-  - curl https://raw.githubusercontent.com/pdmtt/nixos-reinfect/master/nixos-infect.sh | PROVIDER=linode NIXOS_IMPORT=./host.nix NIX_CHANNEL=nixos-26.11 bash -x 2>&1 | tee /tmp/infect.log
+  - curl https://raw.githubusercontent.com/pdmtt/nixos-reinfect/master/nixos-infect.sh | PROVIDER=linode NIXOS_IMPORT=./host.nix NIX_CHANNEL=nixos-26.11 bash -x 2>&1 | tee /var/log/infect.log
 ```
