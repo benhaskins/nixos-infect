@@ -283,7 +283,7 @@ prepareEnv() {
     for grubdev in /dev/vda /dev/sda /dev/xvda /dev/nvme0n1 ; do [[ -e $grubdev ]] && break; done
   fi
 
-  if PROVIDER="linode"; then    
+  if [[ "$PROVIDER" == "linode" ]]; then
     grubdev="nodev"
   fi
 

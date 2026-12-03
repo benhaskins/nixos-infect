@@ -402,7 +402,7 @@ I got nixos running on a 1G machine by starting a debian 11 instance and then us
 
 ```bash
 wget -O- https://raw.githubusercontent.com/elitak/nixos-infect/master/nixos-infect | PROVIDER=layer7 NIX_CHANNEL=nixos-23.05 bash -x
-``` 
+```
 
 ### Self-hosted
 
@@ -480,7 +480,7 @@ Use the following example cloud-init config as your User Data to auto install Ni
 
 #### User Data example
 
-```Yaml
+```yaml
 #cloud-config
 hostname: nixos
 package_update: true
@@ -500,7 +500,7 @@ write_files:
         terminal_input serial;
         terminal_output serial
       '';
-    }  
+    }
 runcmd:
   - curl https://raw.githubusercontent.com/elitak/nixos-infect/master/nixos-infect | NIX_CHANNEL=nixos-25.11 NIXOS_IMPORT=./host.nix bash -x 2>&1 | tee /infect.log
 ```
